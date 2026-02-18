@@ -1,0 +1,6 @@
+@WebTeamProjectStudent_HostAddress = http://localhost:5049
+
+GET {{WebTeamProjectStudent_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
